@@ -1,10 +1,10 @@
-import { Hero, Navbar } from "@/Component";
+import { Hero, Products } from "@/Component";
 
 export default function Home() {
   return (
     <div>
-      <Navbar></Navbar>
       <Hero></Hero>
+      <Products></Products>
     </div>
   );
 }
