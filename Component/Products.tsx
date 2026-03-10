@@ -77,7 +77,7 @@ export default function Products() {
 
                 {/* button */}
                 <Link
-                  href={`/products/${product.id}`}
+                  href={`/allProducts/${product.id}`}
                   className="mt-auto block w-full text-center bg-blue-600 text-white py-2 rounded hover:bg-blue-700 text-sm"
                 >
                   View Details
